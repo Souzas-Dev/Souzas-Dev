@@ -4,15 +4,9 @@
 
 <br />
 
-### ☁️ Cloud Computing &nbsp;·&nbsp; 💻 Desenvolvimento &nbsp;·&nbsp; ⚙️ Automação
+### Suporte Técnico N1 · Help Desk · Service Desk · Infraestrutura Júnior
 
-**Estudo, construo projetos e documento minha evolução em tecnologia.**
-
-![AWS](https://img.shields.io/badge/AWS-Cloud_Computing-7c3aed?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Sistemas-6634b5?style=flat-square&logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-Automação-7c3aed?style=flat-square&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Aprendizado-6634b5?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-7c3aed?style=flat-square&logo=github&logoColor=white)
+**Diagnóstico de Windows e redes · Automação com PowerShell e Bash · AWS em formação**
 
 [Sobre mim](#-sobre-mim) &nbsp;·&nbsp; [Projetos](#-projetos-em-destaque) &nbsp;·&nbsp; [Tecnologias](#-tecnologias-e-ferramentas) &nbsp;·&nbsp; [Minha jornada](#-minha-jornada) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/eduardosouza-dev/)
 
@@ -22,21 +16,28 @@
 
 ## 👋 Sobre mim
 
-Olá! Sou **José Eduardo de Souza**, criador da **Souzas Dev**, minha identidade pessoal na área de tecnologia.
+Sou **José Eduardo de Souza** e estou em transição para TI. Busco minha primeira oportunidade em **Suporte Técnico N1, Help Desk, Service Desk, Infraestrutura Júnior ou Operações Cloud Júnior**, em Campo Grande (MS) ou em trabalho remoto. Meu objetivo de longo prazo é atuar como **Cloud Engineer**.
 
-Estou construindo minha trajetória em **Cloud Computing, Desenvolvimento de Software e Automação**. Atualmente, estudo **AWS na Escola da Nuvem** e aprofundo meus conhecimentos em **Linux, Bash, Python, PowerShell, Git/GitHub e desenvolvimento web**.
+Trago cerca de 10 anos de experiência em atendimento, vendas e rotinas que exigem precisão. Aplico essa bagagem ao diagnosticar problemas, registrar evidências e documentar soluções nos meus projetos.
 
-Gosto de entender como as tecnologias funcionam por dentro: infraestrutura, sistemas operacionais, lógica de programação, estrutura dos códigos e comportamento das aplicações. Uso este GitHub como **portfólio de aprendizagem prática**, com laboratórios, scripts, documentação, resultados e pontos que ainda preciso melhorar.
-
-Minha experiência anterior em **vendas e atendimento ao cliente** complementa essa jornada com comunicação, organização e resolução de problemas.
-
-Desenvolvo meus projetos sozinho, usando **IA como apoio** no planejamento, no código e na documentação.
-
-> 🎯 **Objetivo de longo prazo:** evoluir para **Engenharia de Nuvem (Cloud Engineer)**, construindo uma base consistente em infraestrutura, programação, automação e serviços de nuvem.
+Estudo AWS na **Escola da Nuvem** e participo do **Bootcamp AWS – Cibersegurança da DIO**. Desenvolvo meus projetos individualmente sob a marca **Souzas Dev**, com apoio de IA no planejamento, no código e na documentação.
 
 ## 🚀 Projetos em destaque
 
-Os projetos abaixo representam atividades de estudo e experiências **documentadas**, não produtos comerciais ou comprovação de domínio avançado.
+Reúno aqui ferramentas de suporte, laboratórios de infraestrutura e projetos com arquitetura serverless na AWS.
+
+### 🖥️ [Souzas Desk — Diagnóstico de Windows e Rede](https://github.com/Souzas-Dev/souzas-desk)
+
+Ferramenta em PowerShell 5.1 para rotinas de suporte técnico.
+
+- **Diagnóstico:** coleta informações do sistema, interfaces de rede, gateway e DNS e testa a conectividade.
+- **Saídas:** relatórios em JSON e auditoria em CSV.
+- **Qualidade:** testes com Pester, análise com PSScriptAnalyzer e CI no GitHub Actions.
+- **Status:** em desenvolvimento.
+
+**Stack:** Windows · PowerShell 5.1 · Pester · PSScriptAnalyzer · GitHub Actions
+
+📁 [Explorar o repositório](https://github.com/Souzas-Dev/souzas-desk)
 
 ### ☁️ [AWS Lab — Laboratórios de Cloud](https://github.com/Souzas-Dev/AWS-Lab)
 
@@ -64,19 +65,6 @@ Bot de finanças pessoais no Telegram, em Python, com arquitetura serverless na 
 
 📁 [Ver a vitrine técnica](https://github.com/Souzas-Dev/souzas-finance-bot-showcase)
 
-### 🖥️ [Souzas Desk — Diagnóstico de Windows e Rede](https://github.com/Souzas-Dev/souzas-desk)
-
-Ferramenta em PowerShell 5.1 para rotinas de suporte técnico.
-
-- **Diagnóstico:** coleta informações do sistema, interfaces de rede, gateway e DNS e testa a conectividade.
-- **Saídas:** relatórios em JSON e auditoria em CSV.
-- **Qualidade:** testes com Pester, análise com PSScriptAnalyzer e CI no GitHub Actions.
-- **Status:** em desenvolvimento.
-
-**Stack:** Windows · PowerShell 5.1 · Pester · PSScriptAnalyzer · GitHub Actions
-
-📁 [Explorar o repositório](https://github.com/Souzas-Dev/souzas-desk)
-
 ### 🐧 [Ubuntu Workstation Setup — Linux & Automação](https://github.com/Souzas-Dev/ubuntu-workstation-setup)
 
 Projeto de estudo para automatizar a preparação de um ambiente Ubuntu com ferramentas úteis para desenvolvimento e suporte.
@@ -93,8 +81,6 @@ Projeto de estudo para automatizar a preparação de um ambiente Ubuntu com ferr
 ---
 
 ## 🛠️ Tecnologias e ferramentas
-
-Organizo meus conhecimentos pelo **tipo de experiência**. Estar listado aqui não significa domínio profissional da ferramenta.
 
 | Experiência prática documentada | Tecnologias e temas |
 | :--- | :--- |
@@ -126,10 +112,6 @@ Organizo meus conhecimentos pelo **tipo de experiência**. Estar listado aqui n�
 
 **Agora:** fortalecer fundamentos de infraestrutura, Linux, AWS, programação e automação, aplicando o que estudo em projetos reproduzíveis.
 
-**Porta de entrada profissional:** oportunidades em **Suporte Técnico N1, Help Desk, Service Desk, Infraestrutura Júnior e Operações Cloud Júnior**, enquanto continuo desenvolvendo minhas habilidades em software.
-
-**Direção de carreira:** **Cloud Engineer**, com visão integrada de infraestrutura, desenvolvimento e automação.
-
 ## 📚 Como uso este GitHub
 
 - **Estudo** os conceitos antes de aplicar.
@@ -143,11 +125,7 @@ Se você chegou até aqui, fique à vontade para explorar meus repositórios e a
 
 <div align="center">
 
-### Souzas Dev
-
-**BUILD · LEARN · EVOLVE**
-
-*Construindo hoje. Aprendendo sempre. Evoluindo a cada projeto.*
+**Souzas Dev | Build • Learn • Evolve**
 
 [Ver repositórios](https://github.com/Souzas-Dev?tab=repositories)
 
