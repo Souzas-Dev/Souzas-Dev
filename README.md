@@ -16,9 +16,9 @@
 
 ## 👋 Sobre mim
 
-Sou **José Eduardo de Souza** e estou em transição para TI. Busco minha primeira oportunidade em **Suporte Técnico N1, Help Desk, Service Desk, Infraestrutura Júnior ou Operações Cloud Júnior**, em Campo Grande (MS) ou em trabalho remoto. Meu objetivo de longo prazo é atuar como **Cloud Engineer**.
+Sou **José Eduardo de Souza** e estou em transição para TI. Meu próximo passo é entrar na área por **Suporte Técnico N1, Help Desk, Service Desk, Infraestrutura Júnior ou Operações Cloud Júnior**, em Campo Grande (MS) ou remoto, como primeiro passo para atuar com Cloud. Meu objetivo de longo prazo é atuar como **Cloud Engineer**.
 
-Trago cerca de 10 anos de experiência em atendimento, vendas e rotinas que exigem precisão. Aplico essa bagagem ao diagnosticar problemas, registrar evidências e documentar soluções nos meus projetos.
+Trago cerca de 10 anos de experiência em atendimento em farmácia hospitalar, varejo e vendas, em rotinas que exigem precisão. Aplico essa bagagem ao diagnosticar problemas, registrar evidências e documentar soluções nos meus projetos.
 
 Estudo AWS na **Escola da Nuvem** e participo do **Bootcamp AWS – Cibersegurança da DIO**. Desenvolvo meus projetos individualmente sob a marca **Souzas Dev**, com apoio de IA no planejamento, no código e na documentação.
 
@@ -46,7 +46,7 @@ Prática com serviços AWS, documentação técnica, scripts e evidências de la
 - **EC2:** provisionamento, instâncias Linux, armazenamento EBS, monitoramento e ciclo de vida.
 - **VPC + servidor web:** sub-redes, tabelas de rotas, Security Groups, EC2 e Apache.
 - **Abordagem:** organização de evidências, noções de segurança, monitoramento e controle de custos.
-- **Status:** laboratório em evolução; a documentação também registra verificações e limitações pendentes.
+- **Status:** Lab 01 (EC2) concluído; Lab 02 (VPC + servidor web) com documentação concluída e verificações pendentes registradas.
 
 **Stack:** AWS · Amazon EC2 · VPC · EBS · Amazon Linux · Bash
 
@@ -58,7 +58,7 @@ Bot de finanças pessoais no Telegram, em Python, com arquitetura serverless na 
 
 - **Fluxo:** o Telegram entrega a mensagem por webhook a uma função AWS Lambda; os dados ficam no Amazon DynamoDB, isolados por usuário.
 - **Segurança:** 4 validações antes de acessar os dados, segredos no SSM Parameter Store e IAM com privilégio mínimo.
-- **Operação:** testes automatizados na CI do GitHub Actions e alarmes no CloudWatch.
+- **Operação:** 320 testes automatizados, com 99% de cobertura, na CI do GitHub Actions; alarmes no CloudWatch e deploy com versões imutáveis e rollback.
 - **Status:** em desenvolvimento, piloto por convite. O código-fonte fica em repositório privado; a vitrine pública mostra a arquitetura e as decisões de segurança.
 
 **Stack:** Python · AWS Lambda · DynamoDB · IAM · SSM Parameter Store · CloudWatch · GitHub Actions
@@ -70,11 +70,11 @@ Bot de finanças pessoais no Telegram, em Python, com arquitetura serverless na 
 Projeto de estudo para automatizar a preparação de um ambiente Ubuntu com ferramentas úteis para desenvolvimento e suporte.
 
 - **Bash:** atualização de pacotes, verificações do sistema e instalação de utilitários.
-- **Segurança e qualidade:** modo de simulação (`--dry-run`), registros de execução, tratamento básico de erros e testes Bash.
+- **Segurança e qualidade:** modo de simulação (`--dry-run`), registros de execução, tratamento básico de erros e testes Bash e da interface executados na CI do GitHub Actions.
 - **Python:** protótipo experimental de interface com PySide6 (Qt).
 - **Status:** em pausa. Versão `v1.2.0` documentada; testes de integração em Ubuntu e validação da interface ficaram como pontos de evolução.
 
-**Stack:** Linux · Ubuntu · Bash · Git · Python · PySide6
+**Stack:** Linux · Ubuntu · Bash · Git · Python · PySide6 · GitHub Actions
 
 📁 [Explorar o repositório](https://github.com/Souzas-Dev/ubuntu-workstation-setup) · [Código do script](https://github.com/Souzas-Dev/ubuntu-workstation-setup/blob/main/scripts/setup-ubuntu.sh)
 
