@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-souzas-dev-cloud.png" alt="Souzas Dev | José Eduardo de Souza | Cloud Computing, Desenvolvimento e Automação" width="100%" />
+<img src="./assets/banner-souzas-dev-linkedin.png" alt="Souzas Dev. Da ideia ao código. Do código à nuvem." width="100%" />
 
 <br />
 
