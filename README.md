@@ -16,7 +16,7 @@
 
 ## 👋 Sobre mim
 
-Sou **José Eduardo de Souza** e estou em transição para TI. Meu próximo passo é entrar na área por **Suporte Técnico N1, Help Desk, Service Desk, Infraestrutura Júnior ou Operações Cloud Júnior**, em Campo Grande (MS) ou remoto, como primeiro passo para atuar com Cloud. Meu objetivo de longo prazo é atuar como **Cloud Engineer**.
+Sou **José Eduardo de Souza** e estou em transição para TI. Meu próximo passo é entrar na área por **Suporte Técnico N1, Help Desk, Service Desk, Infraestrutura Júnior ou Operações Cloud Júnior**, em Campo Grande (MS) ou remoto, como porta de entrada para atuar com Cloud. Meu objetivo de longo prazo é atuar como **Cloud Engineer**.
 
 Trago cerca de 10 anos de experiência em atendimento em farmácia hospitalar, varejo e vendas, em rotinas que exigem precisão. Aplico essa bagagem ao diagnosticar problemas, registrar evidências e documentar soluções nos meus projetos.
 
