@@ -4,7 +4,7 @@
 
 <br />
 
-### Suporte Técnico N1 · Help Desk · Service Desk · Infraestrutura Júnior
+### Desenvolvedor Júnior · Python · AWS em formação · PowerShell · Linux
 
 **Diagnóstico de Windows e redes · Automação com PowerShell e Bash · AWS em formação**
 
@@ -16,9 +16,11 @@
 
 ## 👋 Sobre mim
 
-Sou **José Eduardo de Souza** e estou em transição para TI. Meu próximo passo é entrar na área por **Suporte Técnico N1, Help Desk, Service Desk, Infraestrutura Júnior ou Operações Cloud Júnior**, em Campo Grande (MS) ou remoto, como porta de entrada para atuar com Cloud. Meu objetivo de longo prazo é atuar como **Cloud Engineer**.
+Sou **José Eduardo de Souza**, Desenvolvedor Júnior no **Grupo Mais Farmácias**, em Campo Grande (MS), onde apoio o desenvolvimento e a manutenção de sistemas internos. Cheguei à TI depois de cerca de 10 anos em farmácia hospitalar, varejo e atendimento. Meu objetivo de longo prazo é atuar como **Cloud Engineer**, com foco em AWS.
 
-Trago cerca de 10 anos de experiência em atendimento em farmácia hospitalar, varejo e vendas, em rotinas que exigem precisão. Aplico essa bagagem ao diagnosticar problemas, registrar evidências e documentar soluções nos meus projetos.
+Dessa bagagem trago o hábito de seguir procedimentos com precisão, diagnosticar problemas, registrar evidências e documentar soluções, o que aplico no trabalho e nos meus projetos.
+
+**Foco atual:** consolidar fundamentos de desenvolvimento, AWS, Linux e automação, no trabalho e nos projetos pessoais.
 
 Estudo AWS na **Escola da Nuvem** e participo do **Bootcamp AWS – Cibersegurança da DIO**. Desenvolvo meus projetos individualmente sob a marca **Souzas Dev**, com apoio de IA no planejamento, no código e na documentação.
 
